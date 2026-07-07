@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>대한항공 마일리지 적립 꿀팁 ✈️</title>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@latest/dist/web/static/pretendard.css">
+<style>
+  :root{
+    --bg:#f5f6f8;
+    --surface:#ffffff;
+    --surface-2:#f0f2f5;
+    --text:#1a1d24;
+    --text-sub:#5b6270;
+    --text-mute:#8a91a0;
+    --border:#e6e9ef;
+    --primary:#2b6ef2;
+    --primary-soft:#e8f0ff;
+    --accent:#00b894;
+    --accent-soft:#e4f8f1;
+    --shadow:0 4px 20px rgba(30,40,60,.06);
+    --shadow-hover:0 8px 28px rgba(30,40,60,.12);
+    --radius:18px;
+    --ig-grad:linear-gradient(90deg,#4f5bd5 0%,#7b2ff7 22%,#962fbf 40%,#c13584 55%,#e1306c 70%,#f56040 85%,#f9a95c 100%);
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    font-family:'Pretendard',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.7;
+    word-break:keep-all;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .wrap{
+    max-width:960px;
+    margin:0 auto;
+    padding:0 clamp(16px,4vw,28px);
+  }
+
+  /* ===== Instagram Banner ===== */
+  .ig-banner{
+    background:var(--ig-grad);
+    padding:clamp(18px,4vw,26px) clamp(16px,4vw,28px);
+  }
+  .ig-banner-inner{
+    max-width:960px;
+    margin:0 auto;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:center;
+    gap:clamp(12px,3vw,22px);
+    text-align:center;
+  }
+  .ig-banner-text{
+    color:#fff;
+    font-weight:800;
+    font-size:clamp(15px,3.4vw,20px);
+    letter-spacing:-.02em;
+    text-shadow:0 1px 2px rgba(0,0,0,.12);
+  }
+  .ig-pill{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    background:#fff;
+    border-radius:999px;
+    padding:clamp(11px,2.4vw,14px) clamp(18px,4vw,26px);
+    text-decoration:none;
+    font-weight:800;
+    font-size:clamp(14px,3.2vw,18px);
+    letter-spacing:-.02em;
+    box-shadow:0 6px 18px rgba(0,0,0,.18);
+    transition:transform .18s ease, box-shadow .18s ease;
+    min-height:44px;
+  }
+  .ig-pill:active{transform:scale(.97);}
+  @media(hover:hover){.ig-pill:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22);}}
+  .ig-pill .ig-icon{
+    width:26px;height:26px;flex-shrink:0;
+    background:var(--ig-grad);
+    border-radius:8px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .ig-pill .ig-icon svg{width:16px;height:16px;fill:#fff;}
+  .ig-pill .ig-handle{
+    background:var(--ig-grad);
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+  }
+  .ig-pill .ig-follow{color:#1a1d24;}
+
+  /* ===== Hero ===== */
+  header.hero{
+    padding:clamp(38px,8vw,64px) 0 clamp(24px,5vw,36px);
+    text-align:center;
+  }
+  .hero .eyebrow{
+    display:inline-block;
+    background:var(--primary-soft);
+    color:var(--primary);
+    font-weight:700;
+    font-size:clamp(12px,2.8vw,14px);
+    padding:6px 14px;
+    border-radius:999px;
+    margin-bottom:16px;
+  }
+  .hero h1{
+    font-size:clamp(26px,6.4vw,44px);
+    font-weight:800;
+    letter-spacing:-.03em;
+    line-height:1.25;
+    margin-bottom:14px;
+  }
+  .hero p.lead{
+    color:var(--text-sub);
+    font-size:clamp(15px,3.4vw,18px);
+    max-width:620px;
+    margin:0 auto;
+  }
+
+  /* ===== Hero cards ===== */
+  .hero-cards{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:clamp(12px,2.6vw,18px);
+    margin-top:clamp(28px,5vw,40px);
+  }
+  @media(min-width:640px){.hero-cards{grid-template-columns:repeat(3,1fr);}}
+  .h-card{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:clamp(20px,4vw,26px);
+    box-shadow:var(--shadow);
+    text-align:left;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  @media(hover:hover){.h-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);}}
+  .h-card .num{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:40px;height:40px;border-radius:12px;
+    background:var(--primary-soft);color:var(--primary);
+    font-weight:800;font-size:18px;margin-bottom:14px;
+  }
+  .h-card h3{font-size:clamp(16px,3.6vw,19px);font-weight:800;margin-bottom:6px;letter-spacing:-.02em;}
+  .h-card p{color:var(--text-sub);font-size:clamp(13.5px,3vw,15px);}
+
+  /* ===== Sections ===== */
+  section{padding:clamp(28px,6vw,48px) 0;}
+  .section-head{margin-bottom:clamp(20px,4vw,30px);}
+  .section-head .tag{
+    color:var(--primary);font-weight:800;font-size:clamp(13px,3vw,15px);
+    letter-spacing:-.01em;
+  }
+  .section-head h2{
+    font-size:clamp(21px,5vw,32px);
+    font-weight:800;letter-spacing:-.03em;line-height:1.3;margin-top:6px;
+  }
+  .section-head .sub{color:var(--text-sub);font-size:clamp(14px,3.2vw,16px);margin-top:8px;}
+
+  /* Tip block */
+  .tip{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:clamp(22px,4.6vw,32px);
+    box-shadow:var(--shadow);
+    margin-bottom:clamp(16px,3vw,22px);
+  }
+  .tip-badge{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--accent-soft);color:var(--accent);
+    font-weight:800;font-size:clamp(13px,3vw,15px);
+    padding:6px 13px;border-radius:999px;margin-bottom:14px;
+  }
+  .tip h3{font-size:clamp(18px,4.2vw,24px);font-weight:800;letter-spacing:-.02em;margin-bottom:12px;line-height:1.35;}
+  .tip p{color:var(--text-sub);font-size:clamp(14.5px,3.2vw,16.5px);margin-bottom:12px;}
+  .tip p:last-child{margin-bottom:0;}
+  .tip .highlight{
+    background:var(--surface-2);
+    border-left:4px solid var(--primary);
+    border-radius:10px;
+    padding:14px 16px;
+    color:var(--text);
+    font-weight:600;
+    font-size:clamp(14px,3.1vw,16px);
+    margin:14px 0;
+  }
+  .tip .highlight strong{color:var(--primary);}
+
+  /* Card picks inside tip */
+  .card-picks{
+    display:grid;grid-template-columns:1fr;gap:clamp(12px,2.6vw,16px);
+    margin-top:18px;
+  }
+  @media(min-width:700px){.card-picks{grid-template-columns:repeat(3,1fr);}}
+  .pick{
+    background:var(--surface-2);
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:clamp(16px,3.4vw,20px);
+  }
+  .pick h4{font-size:clamp(15px,3.4vw,17px);font-weight:800;letter-spacing:-.02em;margin-bottom:12px;line-height:1.35;}
+  .pick ul{list-style:none;display:flex;flex-direction:column;gap:7px;margin-bottom:12px;}
+  .pick ul li{
+    position:relative;padding-left:16px;
+    font-size:clamp(13px,2.9vw,14.5px);color:var(--text-sub);
+  }
+  .pick ul li::before{content:'•';position:absolute;left:2px;color:var(--primary);font-weight:800;}
+  .pick-rec{
+    font-size:clamp(13px,2.9vw,14.5px);font-weight:700;color:var(--primary);
+    margin:0;line-height:1.5;
+  }
+
+  /* Link buttons */
+  .link-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    text-decoration:none;font-weight:700;
+    font-size:clamp(14px,3.1vw,15.5px);
+    padding:13px 20px;border-radius:12px;
+    min-height:48px;
+    transition:transform .16s ease, box-shadow .16s ease, background .16s ease;
+    letter-spacing:-.01em;
+  }
+  .btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(43,110,242,.28);}
+  .btn-green{background:var(--accent);color:#fff;box-shadow:0 6px 16px rgba(0,184,148,.28);}
+  .btn:active{transform:scale(.97);}
+  @media(hover:hover){.btn:hover{transform:translateY(-2px);}}
+
+  /* ===== Card comparison table ===== */
+  .table-scroll{
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+    border-radius:var(--radius);
+    border:1px solid var(--border);
+    box-shadow:var(--shadow);
+    background:var(--surface);
+  }
+  table{border-collapse:collapse;width:100%;min-width:560px;}
+  thead th{
+    background:var(--surface-2);
+    color:var(--text);
+    font-weight:800;
+    font-size:clamp(13.5px,3vw,15.5px);
+    text-align:left;
+    padding:16px 18px;
+    white-space:nowrap;
+    border-bottom:1px solid var(--border);
+  }
+  tbody td{
+    padding:15px 18px;
+    font-size:clamp(13.5px,3vw,15px);
+    color:var(--text-sub);
+    border-bottom:1px solid var(--border);
+    vertical-align:top;
+  }
+  tbody tr:last-child td{border-bottom:none;}
+  tbody td:first-child{font-weight:800;color:var(--text);white-space:nowrap;}
+  .scroll-hint{
+    text-align:center;color:var(--text-mute);
+    font-size:clamp(12px,2.8vw,13px);margin-top:10px;
+  }
+
+  /* ===== Checklist ===== */
+  .checklist-grid{
+    display:grid;grid-template-columns:1fr;gap:clamp(14px,3vw,20px);
+  }
+  @media(min-width:700px){.checklist-grid{grid-template-columns:repeat(2,1fr);}}
+  .check-card{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:clamp(22px,4.4vw,30px);
+    box-shadow:var(--shadow);
+  }
+  .check-card h3{font-size:clamp(17px,3.8vw,21px);font-weight:800;margin-bottom:16px;letter-spacing:-.02em;}
+  .check-list{list-style:none;display:flex;flex-direction:column;gap:12px;}
+  .check-list li{
+    display:flex;align-items:flex-start;gap:11px;
+    font-size:clamp(14px,3.1vw,16px);color:var(--text-sub);font-weight:500;
+  }
+  .check-list li .ck{
+    flex-shrink:0;width:24px;height:24px;border-radius:8px;
+    background:var(--accent-soft);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:14px;margin-top:2px;
+  }
+  .check-card.warn .ck{background:#fff2e6;color:#f56040;}
+
+  /* ===== FAQ accordion ===== */
+  .faq-item{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:14px;
+    margin-bottom:12px;
+    box-shadow:var(--shadow);
+    overflow:hidden;
+  }
+  .faq-q{
+    width:100%;
+    background:none;border:none;cursor:pointer;
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+    padding:clamp(18px,4vw,22px) clamp(18px,4vw,24px);
+    text-align:left;
+    font-family:inherit;
+    font-size:clamp(15px,3.4vw,17.5px);
+    font-weight:700;color:var(--text);letter-spacing:-.02em;
+    min-height:56px;
+    word-break:keep-all;
+  }
+  .faq-q .plus{
+    flex-shrink:0;width:26px;height:26px;position:relative;
+    transition:transform .25s ease;
+  }
+  .faq-q .plus::before,.faq-q .plus::after{
+    content:'';position:absolute;background:var(--primary);border-radius:2px;
+    top:50%;left:50%;transform:translate(-50%,-50%);
+  }
+  .faq-q .plus::before{width:14px;height:2.5px;}
+  .faq-q .plus::after{width:2.5px;height:14px;transition:opacity .25s ease;}
+  .faq-item.open .plus{transform:rotate(180deg);}
+  .faq-item.open .plus::after{opacity:0;}
+  .faq-a{
+    max-height:0;overflow:hidden;
+    transition:max-height .3s ease;
+  }
+  .faq-a-inner{
+    padding:0 clamp(18px,4vw,24px) clamp(18px,4vw,22px);
+    color:var(--text-sub);
+    font-size:clamp(14px,3.1vw,16px);
+    line-height:1.75;
+  }
+
+  /* ===== Final CTA ===== */
+  .final-cta{
+    text-align:center;
+    padding:clamp(30px,6vw,48px) 0 clamp(10px,2vw,16px);
+  }
+  .final-cta h2{font-size:clamp(20px,4.8vw,30px);font-weight:800;letter-spacing:-.03em;margin-bottom:10px;}
+  .final-cta p{color:var(--text-sub);font-size:clamp(14px,3.2vw,16px);margin-bottom:22px;}
+  .final-cta .link-btns{justify-content:center;}
+
+  footer.site-foot{
+    text-align:center;color:var(--text-mute);
+    font-size:clamp(12px,2.8vw,13.5px);
+    padding:clamp(28px,5vw,40px) 0;
+    line-height:1.8;
+  }
+  .divider{height:1px;background:var(--border);margin:0 auto;max-width:960px;}
+</style>
+</head>
+<body>
+
+<!-- ===== TOP INSTAGRAM BANNER ===== -->
+<div class="ig-banner">
+  <div class="ig-banner-inner">
+    <span class="ig-banner-text">더 많은 꿀정보 얻고 싶다면?</span>
+    <a class="ig-pill" href="https://www.instagram.com/startup_tip_" target="_blank" rel="noopener">
+      <span class="ig-icon">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2Zm0 1.8c-3.15 0-3.5.01-4.74.07-.9.04-1.38.19-1.71.32-.43.17-.74.37-1.06.69-.32.32-.52.63-.69 1.06-.13.33-.28.81-.32 1.71C3.21 8.5 3.2 8.85 3.2 12s.01 3.5.07 4.74c.04.9.19 1.38.32 1.71.17.43.37.74.69 1.06.32.32.63.52 1.06.69.33.13.81.28 1.71.32 1.24.06 1.59.07 4.74.07s3.5-.01 4.74-.07c.9-.04 1.38-.19 1.71-.32.43-.17.74-.37 1.06-.69.32-.32.52-.63.69-1.06.13-.33.28-.81.32-1.71.06-1.24.07-1.59.07-4.74s-.01-3.5-.07-4.74c-.04-.9-.19-1.38-.32-1.71a2.85 2.85 0 0 0-.69-1.06 2.85 2.85 0 0 0-1.06-.69c-.33-.13-.81-.28-1.71-.32C15.5 4.01 15.15 4 12 4Zm0 3.06A4.94 4.94 0 1 1 12 16.94 4.94 4.94 0 0 1 12 7.06Zm0 1.8A3.14 3.14 0 1 0 12 15.14 3.14 3.14 0 0 0 12 8.86Zm5.14-2.02a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Z"/></svg>
+      </span>
+      <span class="ig-handle">startup_tip_</span>
+      <span class="ig-follow">팔로우하기</span>
+    </a>
+  </div>
+</div>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">✈️ 대한항공 마일리지 완벽 가이드</span>
+    <h1>대한항공 마일리지<br>똑똑하게 모으는 법</h1>
+    <p class="lead">가까운 지역부터 미국·스위스·이탈리아·영국·프랑스·스페인·하와이·베트남까지, 일등석과 비즈니스만 타고 다닌 실전 노하우. 마일리지는 카드만 쓴다고 쌓이지 않습니다. 핵심은 딱 3가지예요.</p>
+
+    <div class="hero-cards">
+      <div class="h-card">
+        <span class="num">1</span>
+        <h3>카드 이벤트 참여</h3>
+        <p>일반 적립은 느립니다. 이벤트는 20~40만 원만 써도 한 번에 3,000~15,000마일.</p>
+      </div>
+      <div class="h-card">
+        <span class="num">2</span>
+        <h3>네이버 포인트 전환</h3>
+        <p>쇼핑에 쓰면 할인으로 끝. 마일리지로 전환하면 여행 자산이 됩니다.</p>
+      </div>
+      <div class="h-card">
+        <span class="num">3</span>
+        <h3>적립 카드 사용</h3>
+        <p>1,000원당 1마일, 라운지·발렛 혜택까지 챙기는 카드로 일상 소비를 마일리지로.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== TIP 1 ===== -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">핵심 전략</span>
+      <h2>마일리지 빠르게 모으는 3가지 방법</h2>
+      <p class="sub">이 3가지를 함께해야 마일리지가 훨씬 빨리 쌓입니다.</p>
+    </div>
+
+    <div class="tip">
+      <span class="tip-badge">1️⃣ 카드 이벤트</span>
+      <h3>대한항공 카드 이벤트는 무조건 참여</h3>
+      <p>일반 적립만으로는 속도가 너무 느려요. 예를 들어 <strong>1,000원당 1마일이면 100만 원을 써도 겨우 1,000마일</strong>입니다.</p>
+      <div class="highlight">그런데 카드 이벤트는 <strong>20~40만 원만 쓰면 한 번에 3,000~15,000마일</strong>까지 쌓이는 경우가 있어요.</div>
+      <p>전부 중복 참여 가능하니 꼭 참여해주세요! 거의 매달 이벤트가 나오니 수시로 확인해 주시고요. 마일리지 모으실 분들은 저장해두세요 📌</p>
+      <div class="link-btns">
+        <a class="btn btn-primary" href="https://www.koreanair.com/contents/promotion/list" target="_blank" rel="noopener">✈️ 대한항공 프로모션 바로가기</a>
+      </div>
+    </div>
+
+    <div class="tip">
+      <span class="tip-badge">2️⃣ 포인트 전환</span>
+      <h3>네이버 포인트는 현금처럼 쓰지 마세요</h3>
+      <p>네이버 포인트를 그냥 쇼핑할 때 쓰면 그 순간 할인으로 끝납니다. 하지만 대한항공 마일리지로 전환하면 나중에 <strong>항공권, 좌석 승급 등에 쓸 수 있는 여행 자산</strong>이 됩니다.</p>
+      <div class="highlight">단, <strong>전환 비율과 한도는 바뀔 수 있으니</strong> 전환 전에 꼭 확인하세요.</div>
+      <div class="link-btns">
+        <a class="btn btn-green" href="https://pay.naver.com/pay-point-convert-in/koreanairmileage/save" target="_blank" rel="noopener">💚 네이버페이 → 마일리지 전환</a>
+      </div>
+    </div>
+
+    <div class="tip">
+      <span class="tip-badge">3️⃣ 적립 카드</span>
+      <h3>마일리지 적립 카드 쓰기 💳</h3>
+      <p>마일리지 카드를 고를 때는 아래 4가지만 보면 됩니다. 일상 소비를 자연스럽게 마일리지로 바꿔주는 게 핵심이에요.</p>
+      <div class="highlight">✔️ 1,000원당 1마일 적립&nbsp;&nbsp;✔️ 연회비 5만 원 이내&nbsp;&nbsp;✔️ 공항 라운지 무료 이용&nbsp;&nbsp;✔️ 공항/호텔 발렛 혜택</div>
+
+      <div class="card-picks">
+        <div class="pick">
+          <h4>💳 KB 스카이패스 티타늄</h4>
+          <ul>
+            <li>1,000원당 1마일 적립</li>
+            <li>연회비 4만 원대</li>
+            <li>공항 라운지 혜택</li>
+            <li>공항/호텔 발렛 혜택</li>
+            <li>해외·면세점 추가 적립 가능</li>
+          </ul>
+          <p class="pick-rec">👉 마일리지 입문용으로 무난한 카드</p>
+        </div>
+        <div class="pick">
+          <h4>💳 신한 Air One</h4>
+          <ul>
+            <li>1,000원당 1마일 기본 적립</li>
+            <li>항공·면세·해외 결제 추가 적립</li>
+            <li>월 기본 적립 한도 없음</li>
+            <li>여행·출장이 잦은 사람에게 유리</li>
+          </ul>
+          <p class="pick-rec">👉 해외 결제나 항공권 결제가 많은 분께 추천</p>
+        </div>
+        <div class="pick">
+          <h4>💳 삼성카드 &amp; MILEAGE PLATINUM</h4>
+          <ul>
+            <li>1,000원당 1마일 기본 적립</li>
+            <li>연회비 4만 원대</li>
+            <li>인천공항 라운지 혜택</li>
+            <li>공항 발렛 혜택</li>
+            <li>전월 실적 없는 기본 적립 구조</li>
+          </ul>
+          <p class="pick-rec">👉 일상 소비를 마일리지로 바꾸기 좋은 카드</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CARD COMPARISON TABLE ===== -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">추천 카드</span>
+      <h2>마일리지 적립 카드 3가지 비교</h2>
+      <p class="sub">소비 성향에 맞는 카드를 골라보세요.</p>
+    </div>
+
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>카드</th>
+            <th>기본 적립</th>
+            <th>연회비</th>
+            <th>주요 혜택</th>
+            <th>추천 대상</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>KB 스카이패스 티타늄</td>
+            <td>1,000원당 1마일</td>
+            <td>4만 원대</td>
+            <td>공항 라운지 · 공항/호텔 발렛 · 해외·면세점 추가 적립</td>
+            <td>마일리지 입문용으로 무난한 카드</td>
+          </tr>
+          <tr>
+            <td>신한 Air One</td>
+            <td>1,000원당 1마일</td>
+            <td>—</td>
+            <td>항공·면세·해외 결제 추가 적립 · 월 기본 적립 한도 없음</td>
+            <td>해외 결제·항공권 결제가 많은 분</td>
+          </tr>
+          <tr>
+            <td>삼성카드 &amp; MILEAGE PLATINUM</td>
+            <td>1,000원당 1마일</td>
+            <td>4만 원대</td>
+            <td>인천공항 라운지 · 공항 발렛 · 전월 실적 없는 기본 적립</td>
+            <td>일상 소비를 마일리지로 바꾸기 좋은 카드</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="scroll-hint">← 표를 좌우로 밀어서 전체 내용을 확인하세요 →</p>
+  </div>
+</section>
+
+<!-- ===== CHECKLIST ===== -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">체크리스트</span>
+      <h2>발급 전 꼭 확인하세요 ✅</h2>
+      <p class="sub">카드 혜택은 언제든 바뀔 수 있어요. 발급 전 아래 항목을 카드사 공식 홈페이지에서 확인하세요.</p>
+    </div>
+
+    <div class="checklist-grid">
+      <div class="check-card">
+        <h3>💳 마일리지 카드 고르는 4가지</h3>
+        <ul class="check-list">
+          <li><span class="ck">✓</span> 1,000원당 1마일 적립되는가</li>
+          <li><span class="ck">✓</span> 연회비가 5만 원 이내인가</li>
+          <li><span class="ck">✓</span> 공항 라운지를 무료로 이용할 수 있는가</li>
+          <li><span class="ck">✓</span> 공항·호텔 발렛 혜택이 있는가</li>
+        </ul>
+      </div>
+      <div class="check-card warn">
+        <h3>⚠️ 발급 전 최종 점검</h3>
+        <ul class="check-list">
+          <li><span class="ck">!</span> 연회비 금액을 정확히 확인했는가</li>
+          <li><span class="ck">!</span> 전월 실적 조건이 있는가</li>
+          <li><span class="ck">!</span> 적립 한도가 걸려 있는가</li>
+          <li><span class="ck">!</span> 라운지 이용 횟수·발렛 조건은 어떤가</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ACCORDION ===== -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">자주 묻는 질문</span>
+      <h2>마일리지 FAQ</h2>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">카드만 열심히 쓰면 마일리지가 빨리 쌓이나요?<span class="plus"></span></button>
+      <div class="faq-a"><div class="faq-a-inner">아니에요. 일반 적립은 1,000원당 1마일 수준이라 100만 원을 써도 1,000마일 정도입니다. 카드 이벤트 참여, 네이버 포인트 전환을 함께해야 훨씬 빠르게 쌓입니다.</div></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">카드 이벤트는 여러 개 중복으로 참여할 수 있나요?<span class="plus"></span></button>
+      <div class="faq-a"><div class="faq-a-inner">대부분 중복 참여가 가능합니다. 거의 매달 새로운 이벤트가 나오니 대한항공 프로모션 페이지를 수시로 확인해 빠짐없이 참여하는 게 좋습니다.</div></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">네이버 포인트는 어떻게 마일리지로 바꾸나요?<span class="plus"></span></button>
+      <div class="faq-a"><div class="faq-a-inner">네이버페이 전환 페이지에서 포인트를 대한항공 마일리지로 전환할 수 있습니다. 다만 전환 비율과 한도는 정책에 따라 바뀔 수 있으니 전환 전에 반드시 확인하세요.</div></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">마일리지 카드를 고를 때 가장 중요한 기준은요?<span class="plus"></span></button>
+      <div class="faq-a"><div class="faq-a-inner">① 1,000원당 1마일 적립, ② 연회비 5만 원 이내, ③ 공항 라운지 무료 이용, ④ 공항·호텔 발렛 혜택 — 이 4가지를 기준으로 소비 성향에 맞는 카드를 고르면 됩니다.</div></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">카드 발급 전에 꼭 확인해야 할 게 있나요?<span class="plus"></span></button>
+      <div class="faq-a"><div class="faq-a-inner">카드 혜택은 언제든 바뀔 수 있습니다. 연회비, 전월 실적, 적립 한도, 라운지 이용 횟수, 발렛 조건을 카드사 공식 홈페이지에서 반드시 확인한 뒤 발급하세요.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA (Official links) ===== -->
+<section>
+  <div class="wrap final-cta">
+    <h2>✨ 마일리지 빨리 모으는 공식</h2>
+    <p>카드 적립 + 이벤트 참여 + 포인트 전환. 아래 링크 2개는 꼭 저장해두세요 📌</p>
+    <div class="link-btns">
+      <a class="btn btn-primary" href="https://www.koreanair.com/contents/promotion/list" target="_blank" rel="noopener">✈️ 대한항공 이벤트 확인</a>
+      <a class="btn btn-green" href="https://pay.naver.com/pay-point-convert-in/koreanairmileage/save" target="_blank" rel="noopener">💚 네이버 포인트 전환</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ===== BOTTOM INSTAGRAM BANNER ===== -->
+<div class="ig-banner">
+  <div class="ig-banner-inner">
+    <span class="ig-banner-text">더 많은 꿀정보 얻고 싶다면?</span>
+    <a class="ig-pill" href="https://www.instagram.com/startup_tip_" target="_blank" rel="noopener">
+      <span class="ig-icon">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2Zm0 1.8c-3.15 0-3.5.01-4.74.07-.9.04-1.38.19-1.71.32-.43.17-.74.37-1.06.69-.32.32-.52.63-.69 1.06-.13.33-.28.81-.32 1.71C3.21 8.5 3.2 8.85 3.2 12s.01 3.5.07 4.74c.04.9.19 1.38.32 1.71.17.43.37.74.69 1.06.32.32.63.52 1.06.69.33.13.81.28 1.71.32 1.24.06 1.59.07 4.74.07s3.5-.01 4.74-.07c.9-.04 1.38-.19 1.71-.32.43-.17.74-.37 1.06-.69.32-.32.52-.63.69-1.06.13-.33.28-.81.32-1.71.06-1.24.07-1.59.07-4.74s-.01-3.5-.07-4.74c-.04-.9-.19-1.38-.32-1.71a2.85 2.85 0 0 0-.69-1.06 2.85 2.85 0 0 0-1.06-.69c-.33-.13-.81-.28-1.71-.32C15.5 4.01 15.15 4 12 4Zm0 3.06A4.94 4.94 0 1 1 12 16.94 4.94 4.94 0 0 1 12 7.06Zm0 1.8A3.14 3.14 0 1 0 12 15.14 3.14 3.14 0 0 0 12 8.86Zm5.14-2.02a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Z"/></svg>
+      </span>
+      <span class="ig-handle">startup_tip_</span>
+      <span class="ig-follow">팔로우하기</span>
+    </a>
+  </div>
+</div>
+
+<footer class="site-foot">
+  <div class="wrap">
+    본 콘텐츠는 참고용 정보이며, 카드 혜택·전환 비율·이벤트 조건은 변경될 수 있습니다.<br>
+    발급 및 전환 전 반드시 각 사 공식 홈페이지에서 최신 정보를 확인하세요.
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+
+      // 다른 항목 닫기 (한 번에 하나만 열기)
+      document.querySelectorAll('.faq-item.open').forEach(function(openItem){
+        openItem.classList.remove('open');
+        openItem.querySelector('.faq-a').style.maxHeight = null;
+      });
+
+      if(!isOpen){
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
